@@ -65,6 +65,7 @@ PACKAGES=(
     whatweb
     burpsuite
     firefox-esr
+    wpscan
 
     # Network and SMB
     netcat-openbsd
